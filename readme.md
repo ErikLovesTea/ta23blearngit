@@ -6,3 +6,4 @@ change 2 (main)
 feature 3 (feature)
 main work 1
 main work 1
+shared line A
